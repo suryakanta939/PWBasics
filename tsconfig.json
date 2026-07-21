@@ -1,0 +1,18 @@
+{
+//   "compilerOptions": {
+//     "target": "ESNext",
+//     "module": "CommonJS",
+//     "moduleResolution": "Node",
+//     "types": ["node", "@playwright/test"],
+//     "esModuleInterop": true,
+//     "strict": true
+//   },
+  "compilerOptions": {
+        "target": "ESNext",
+        "module": "CommonJS",
+        "resolveJsonModule": true,
+        "esModuleInterop": true,
+        "strict": false,
+        "noImplicitAny": false
+    }
+}
