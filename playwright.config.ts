@@ -12,6 +12,22 @@ import { defineConfig, devices } from '@playwright/test';
 /**
  * See https://playwright.dev/docs/test-configuration.
  */
+
+
+/*
+
+1. fullyParallel = true and workers = 1 - Test case will run in sequential order
+2. fullyParallel = false and workers = 1 - Test case will run in sequential order
+3. fullyParallel = false and workers > 1 - The TEST FILE will be executed in the 
+parallel mode but not the test cases inside the file
+4. fullyParallel = true and workers > 1 - The TEST CASES inside the file will run
+in the parallel mode but not the test file
+
+
+fileName.spec.ts
+fileName.test.ts
+
+*/
 export default defineConfig({
   testDir: './tests',
   /* Run tests in files in parallel */
@@ -23,7 +39,7 @@ export default defineConfig({
   /* Opt out of parallel tests on CI. */
   workers: process.env.CI ? 1 : 1,
   /* Reporter to use. See https://playwright.dev/docs/test-reporters */
-  reporter: 'html',
+  reporter: [['html'],['line'],['allure-playwright'],['monocart-reporter']],
   /* Shared settings for all the projects below. See https://playwright.dev/docs/api/class-testoptions. */
   timeout:60000,
   /* to increase assertion timeout*/
