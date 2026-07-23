@@ -1,0 +1,7 @@
+>>> The order status is 201
+{
+  orders: [ '6a61f7bc85b8849b4906c329' ],
+  productOrderId: [ '6960eac0c941646b7a8b3e68' ],
+  message: 'Order Placed Successfully'
+}
+>>> The prder id is :6a61f7bc85b8849b4906c329
