@@ -1,0 +1,4 @@
+>>> The base URL is :https://rahulshettyacademy.com/client/prod......................
+>>> The availabe products :ADIDAS ORIGINAL
+>>> The availabe products :ZARA COAT 3
+>>> The availabe products :iphone 13 pro

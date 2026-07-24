@@ -1,0 +1,3 @@
+>>> The product price from the dashboard page is:$ 11500
+>>> The product name from the prodcut details page is:ZARA COAT 3
+>>> The product price from the prodcut details page is:$ 11500

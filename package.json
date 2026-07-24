@@ -6,7 +6,10 @@
   "scripts": {
     "test-dashbaord": "npx playwright test tests/DashboardPageTest.spec.ts",
     "smokeTest": "npx playwright test -g @smoke",
-    "regressionTest": "npx playwright test -g @regression"
+    "regressionTest": "npx playwright test -g @regression",
+    "test:qa":"set ENV=qa&& npx playwright test -g @smoke",
+     "test:prod":"set ENV=prod&& npx playwright test tests/readDataFromENV.spec.ts"
+
   },
   "keywords": [],
   "author": "",
@@ -16,6 +19,7 @@
     "@types/node": "^26.1.1",
     "allure-commandline": "^2.43.0",
     "allure-playwright": "^3.10.2",
+    "dotenv": "^17.4.2",
     "monocart-reporter": "^2.12.3",
     "xlsx": "^0.18.5"
   }
